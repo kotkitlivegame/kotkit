@@ -92,18 +92,18 @@ These pictures were taken in test mode, so the names, comments and gifts in them
 
 <table>
 <tr>
-<td width="25%" valign="top"><img src="images/play-rope-war.webp" alt="Rope War" width="260"><br><b>Rope War</b><br>Viewers type a team's word and pull the rope to their side.</td>
-<td width="25%" valign="top"><img src="images/play-derby-rush.webp" alt="Derby Rush" width="260"><br><b>Derby Rush</b><br>Every message with a horse's number makes that horse faster.</td>
-<td width="25%" valign="top"><img src="images/play-zombie-siege.webp" alt="Zombie Siege" width="260"><br><b>Zombie Siege</b><br>Each message sends a zombie with the viewer's name to the fortress.</td>
-<td width="25%" valign="top"><img src="images/play-grand-wedding.webp" alt="Grand Wedding" width="260"><br><b>Grand Wedding</b><br>Everyone who writes joins the dance under their own name.</td>
+<td width="20%" valign="top"><img src="images/play-rope-war.webp" alt="Rope War" width="260"><br><b>Rope War</b><br>Viewers type a team's word and pull the rope to their side.</td>
+<td width="20%" valign="top"><img src="images/play-derby-rush.webp" alt="Derby Rush" width="260"><br><b>Derby Rush</b><br>Every message with a horse's number makes that horse faster.</td>
+<td width="20%" valign="top"><img src="images/play-zombie-siege.webp" alt="Zombie Siege" width="260"><br><b>Zombie Siege</b><br>Each message sends a zombie with the viewer's name to the fortress.</td>
+<td width="20%" valign="top"><img src="images/play-grand-wedding.webp" alt="Grand Wedding" width="260"><br><b>Grand Wedding</b><br>Everyone who writes joins the dance under their own name.</td>
+<td width="20%" valign="top"><img src="images/play-hair-cutter.webp" alt="Hair Cutter" width="260"><br><b>Hair Cutter</b><br>You shave with the mouse while viewers get in the way with gifts.</td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="images/play-hair-cutter.webp" alt="Hair Cutter" width="280"><br><b>Hair Cutter</b><br>You shave with the mouse while viewers get in the way with gifts.</td>
-<td width="33%" valign="top"><img src="images/play-only-wc.webp" alt="Only WC" width="280"><br><b>Only WC</b><br>You scrub a huge floor clean with a brush.</td>
-<td width="33%" valign="top"><img src="images/play-money-clean.webp" alt="Money Clean" width="280"><br><b>Money Clean</b><br>You vacuum up a bank vault full of money.</td>
+<td width="50%" valign="top"><img src="images/play-only-wc.webp" alt="Only WC" width="440"><br><b>Only WC</b><br>You scrub a huge floor clean with a brush.</td>
+<td width="50%" valign="top"><img src="images/play-money-clean.webp" alt="Money Clean" width="440"><br><b>Money Clean</b><br>You vacuum up a bank vault full of money.</td>
 </tr>
 </table>
 

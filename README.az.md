@@ -94,18 +94,18 @@ Bu şəkillər sınaq rejimində çəkilib, ona görə içindəki adlar, şərhl
 
 <table>
 <tr>
-<td width="25%" valign="top"><img src="images/play-rope-war.webp" alt="Rope War" width="260"><br><b>Rope War</b><br>İzləyicilər komandanın sözünü yazıb kəndiri öz tərəfinə çəkir.</td>
-<td width="25%" valign="top"><img src="images/play-derby-rush.webp" alt="Derby Rush" width="260"><br><b>Derby Rush</b><br>Atın nömrəsi yazılan hər mesaj həmin atı sürətləndirir.</td>
-<td width="25%" valign="top"><img src="images/play-zombie-siege.webp" alt="Zombie Siege" width="260"><br><b>Zombie Siege</b><br>Hər mesaj qalaya izləyicinin adı ilə bir zombi göndərir.</td>
-<td width="25%" valign="top"><img src="images/play-grand-wedding.webp" alt="Grand Wedding" width="260"><br><b>Grand Wedding</b><br>Yazan hər kəs öz adı ilə yallıya qoşulur.</td>
+<td width="20%" valign="top"><img src="images/play-rope-war.webp" alt="Rope War" width="260"><br><b>Rope War</b><br>İzləyicilər komandanın sözünü yazıb kəndiri öz tərəfinə çəkir.</td>
+<td width="20%" valign="top"><img src="images/play-derby-rush.webp" alt="Derby Rush" width="260"><br><b>Derby Rush</b><br>Atın nömrəsi yazılan hər mesaj həmin atı sürətləndirir.</td>
+<td width="20%" valign="top"><img src="images/play-zombie-siege.webp" alt="Zombie Siege" width="260"><br><b>Zombie Siege</b><br>Hər mesaj qalaya izləyicinin adı ilə bir zombi göndərir.</td>
+<td width="20%" valign="top"><img src="images/play-grand-wedding.webp" alt="Grand Wedding" width="260"><br><b>Grand Wedding</b><br>Yazan hər kəs öz adı ilə yallıya qoşulur.</td>
+<td width="20%" valign="top"><img src="images/play-hair-cutter.webp" alt="Hair Cutter" width="260"><br><b>Hair Cutter</b><br>Sən maus ilə saç qırxırsan, izləyicilər hədiyyə ilə mane olur.</td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="images/play-hair-cutter.webp" alt="Hair Cutter" width="280"><br><b>Hair Cutter</b><br>Sən maus ilə saç qırxırsan, izləyicilər hədiyyə ilə mane olur.</td>
-<td width="33%" valign="top"><img src="images/play-only-wc.webp" alt="Only WC" width="280"><br><b>Only WC</b><br>Nəhəng döşəməni fırça ilə sürtüb təmizləyirsən.</td>
-<td width="33%" valign="top"><img src="images/play-money-clean.webp" alt="Money Clean" width="280"><br><b>Money Clean</b><br>Pulla dolu bank xəzinəsini tozsoranla yığırsan.</td>
+<td width="50%" valign="top"><img src="images/play-only-wc.webp" alt="Only WC" width="440"><br><b>Only WC</b><br>Nəhəng döşəməni fırça ilə sürtüb təmizləyirsən.</td>
+<td width="50%" valign="top"><img src="images/play-money-clean.webp" alt="Money Clean" width="440"><br><b>Money Clean</b><br>Pulla dolu bank xəzinəsini tozsoranla yığırsan.</td>
 </tr>
 </table>
 
