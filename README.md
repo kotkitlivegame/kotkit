@@ -8,7 +8,7 @@ In an ordinary live, viewers only watch and write. With KOTKIT they are inside t
 
 <h2 align="center"><a href="https://github.com/kotkitlivegame/kotkit/releases/latest/download/KOTKIT-setup.exe">⬇ Download KOTKIT for Windows</a></h2>
 
-<p align="center">Free to sign up · All 24 games free for the first 12 hours · 7 languages</p>
+<p align="center">Free to sign up · All 24 games free for the first 12 hours · 10 more games are being made · 7 languages</p>
 
 **What you need:** a Windows computer, a Google account, a TikTok account that can go live, and OBS or TikTok LIVE Studio. Your viewers download nothing.
 
@@ -108,6 +108,8 @@ These pictures were taken in test mode, so the names, comments and gifts in them
 </table>
 
 ## All 24 games
+
+> **10 more games are being made.** They will come to KOTKIT with updates as they are finished.
 
 ### KOTKIT originals: 16 games
 

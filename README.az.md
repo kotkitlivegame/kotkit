@@ -8,7 +8,7 @@ Adi yayımda izləyici yalnız baxır və yazır. KOTKIT ilə o, oyunun içində
 
 <h2 align="center"><a href="https://github.com/kotkitlivegame/kotkit/releases/latest/download/KOTKIT-setup.exe">⬇ KOTKIT-i Windows üçün endir</a></h2>
 
-<p align="center">Qeydiyyat pulsuzdur · İlk 12 saat 24 oyunun hamısı pulsuzdur · 7 dil</p>
+<p align="center">Qeydiyyat pulsuzdur · İlk 12 saat 24 oyunun hamısı pulsuzdur · Daha 10 oyun hazırlanır · 7 dil</p>
 
 **Nə lazımdır:** Windows kompüteri, Google hesabı, canlı yayım aça bilən TikTok hesabı, OBS və ya TikTok LIVE Studio. İzləyicilər heç nə yükləmir.
 
@@ -110,6 +110,8 @@ Bu şəkillər sınaq rejimində çəkilib, ona görə içindəki adlar, şərhl
 </table>
 
 ## 24 oyunun hamısı
+
+> **Daha 10 oyun hazırlanma mərhələsindədir.** Hazır olduqca KOTKIT-ə yenilənmə ilə gələcək.
 
 ### KOTKIT özəl: 16 oyun
 
